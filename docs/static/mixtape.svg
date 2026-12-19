@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#5a7997"/></pattern>
+<pattern id="knit" width="8" height="8" patternUnits="userSpaceOnUse"><path fill="#658485" d="M0 0h4v4H0Zm4 4h4v4H4Z"/></pattern>
+</defs>
+<g transform="rotate(-9 188 52)">
+<ellipse cx="188" cy="52" rx="74" ry="33" fill="#cbdfe7"/>
+<ellipse cx="188" cy="52" rx="74" ry="33" fill="url(#dots)"/>
+<ellipse cx="188" cy="52" rx="80" ry="18" transform="rotate(-12 188 52)" stroke="#4b657e" fill="none" stroke-width="1.4"/>
+</g>
+<g stroke="#505c73" stroke-linejoin="round" transform="translate(93 9) rotate(8 50 38)">
+<rect x="0" y="0" width="106" height="69" rx="4" fill="#ecb7c4" stroke="#fff" stroke-width="7"/>
+<rect x="0" y="0" width="106" height="69" rx="4" fill="none" stroke-width="1.7"/>
+<rect x="7" y="6" width="92" height="43" rx="4" fill="#fffbee"/>
+<path d="M7 26h92v5H7Z" fill="#8db5ac" stroke="none"/>
+<path d="M20 68l5-13h56l5 13Z" fill="#ffd9df"/>
+<rect x="22" y="22" width="63" height="20" rx="10" fill="#58627b"/>
+<g fill="#fff9ed"><circle cx="33" cy="32" r="7"/><circle cx="74" cy="32" r="7"/><rect x="46" y="28" width="15" height="8"/></g>
+<path d="M32 32h2m39 0h2M28 61h4m41 0h4" stroke-width="4"/>
+<path d="M37 15h55" stroke-dasharray="1 2"/>
+<text x="12" y="17" fill="#555875" stroke="none" font-family="monospace" font-weight="bold" font-size="10">A 01</text>
+</g>
+<path d="M55 6v25H30v4h25v25h4V35h25v-4H59V6Z" fill="#9dbbb1"/>
+<path d="m227 12 7 10 12-5-5 11 10 8-13-1-4 12-4-12-13 1 10-8-5-11 6 3Z" fill="#d9df8c" stroke="#5b7266"/>
+<path d="M6 62h61v8H6z" fill="url(#knit)"/>
+<text x="199" y="88" font-family="monospace" font-size="12" font-style="italic" fill="#455975">(*'ー')ﾉ</text>
+</svg>

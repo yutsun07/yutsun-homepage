@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 108">
+ <defs>
+ <linearGradient id="h" x2=".25" y2="1"><stop stop-color="#fffaf9"/><stop offset=".28" stop-color="#ffabd3"/><stop offset=".56" stop-color="#e489ac"/><stop offset=".85" stop-color="#ffd5ed"/><stop offset="1" stop-color="#f28ab0"/></linearGradient>
+ <linearGradient id="metal" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".22" stop-color="#9bc7ea"/><stop offset=".38" stop-color="#fdfaff"/><stop offset=".49" stop-color="#6b7995"/><stop offset=".53" stop-color="#a3ece6"/><stop offset=".8" stop-color="#ffe4fb"/><stop offset="1" stop-color="#8598c3"/></linearGradient>
+ <radialGradient id="lens"><stop stop-color="#88b4bd"/><stop offset=".5" stop-color="#4c6688"/><stop offset="1" stop-color="#24283c"/></radialGradient>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fffcfc"/></pattern>
+ </defs><path id="point" d="M68 6L75 41L114 50L76 63L63 103L47 69L6 62L43 43Z" fill="url(#metal)" stroke="#464b64" stroke-linejoin="round" stroke-width="3"/><path d="M66 21L70 46L94 51L71 59L62 86L51 63L26 60L48 48Z" fill="#f9e595" stroke="#6c6680" stroke-width="2"/><path d="M66 21L70 46L94 51L71 59L62 86L51 63L26 60L48 48Z" fill="url(#dots)"/></svg>

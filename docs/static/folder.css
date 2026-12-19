@@ -1,0 +1,25 @@
+.holder{position:relative}.profile:after{display:none}
+#heart{position:absolute;width:38%;aspect-ratio:110/141;right:-8%;bottom:7%;background:url(lock.svg) center/contain no-repeat;z-index:9;filter:drop-shadow(1px 2px 1px #66516b44)}
+#heart:hover{filter:drop-shadow(0 0 4px #da699b)}
+[data-move],.cutout>[data-move]:not(.hero),.profile img{touch-action:none;cursor:grab;pointer-events:auto;user-select:none;-webkit-user-drag:none}
+[data-move]{z-index:6;position:relative}
+[data-move].moving,.moving img,.cutout>.moving:not(.hero){cursor:grabbing;z-index:35;filter:drop-shadow(3px 5px 4px #32466342)}
+.cutout{isolation:auto}
+.cam{position:absolute;right:-1%;bottom:-8%;width:9%;aspect-ratio:1.3;background:url(snap.svg) center/contain no-repeat;rotate:12deg;filter:drop-shadow(1px 2px white) drop-shadow(1px 1px 1px #48456088)}
+.hero strong.dream{width:46%;left:4%;top:33%;transform:rotate(-3deg);filter:drop-shadow(1px 2px 0 #6b6f92) drop-shadow(0 0 4px #fff8)}
+.dream i{position:absolute;left:31%;top:-13%;color:#fffdeb;font:3cqw Georgia;animation:glint 3s infinite}.dream i:last-child{left:75%;top:97%;animation-delay:-1.3s}
+.directory.fold{animation:fold .42s ease-out;transform-origin:0 0}
+@keyframes fold{0%,100%{transform:none}32%{transform:scale(.949,.96)}}
+main.slidein{animation:folder .36s .115s cubic-bezier(.16,.7,.19,1) backwards}
+@keyframes folder{from{opacity:0;transform:translateX(var(--page-shift,22px)) scale(.99);clip-path:inset(0 5% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+.fold .on svg{animation:flip .46s ease-out}
+@keyframes flip{0%{transform:perspective(140px) rotateY(-165deg)}50%{transform:perspective(140px) rotateY(-86deg)}100%{transform:none}}
+.drawer{margin:0 4px 3px 19px;border-left:1px dashed #8faaa2;padding:3px 0 3px 6px;background:#f1f7f2}
+.fold .drawer{animation:pull .32s .11s ease-out backwards}
+@keyframes pull{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(-7px)}to{opacity:1;clip-path:inset(0)}}
+.drawer a{font-size:12px;font-weight:400;padding:4px 3px;gap:5px}
+.drawer a.selected,.drawer a:hover{background:#fbe1ed;border-color:transparent;color:#755075}
+.drawer a:before{content:'└';color:#819c97}
+.month{position:relative}.days a.chosen{box-shadow:inset 0 0 0 2px #cd869e;font-weight:bold}.days a:hover{box-shadow:inset 0 0 0 2px #79af9e}
+@media(max-width:700px){#heart{width:28px;right:-7px;bottom:12px}.cam{width:14%;bottom:-6%}.drawer{margin:0;padding:1px}.drawer a{font-size:11px;letter-spacing:0;padding:6px 0}.drawer a:before{display:none}.hero strong.dream{width:51%;left:1.5%;top:36%}}
+nav .toplink[aria-expanded=false]:after{content:'▸'}

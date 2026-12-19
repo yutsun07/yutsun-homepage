@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 141">
+ <defs>
+ <linearGradient id="h" x2=".25" y2="1"><stop stop-color="#fffaf9"/><stop offset=".28" stop-color="#ffabd3"/><stop offset=".56" stop-color="#e489ac"/><stop offset=".85" stop-color="#ffd5ed"/><stop offset="1" stop-color="#f28ab0"/></linearGradient>
+ <linearGradient id="metal" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".22" stop-color="#9bc7ea"/><stop offset=".38" stop-color="#fdfaff"/><stop offset=".49" stop-color="#6b7995"/><stop offset=".53" stop-color="#a3ece6"/><stop offset=".8" stop-color="#ffe4fb"/><stop offset="1" stop-color="#8598c3"/></linearGradient>
+ <radialGradient id="lens"><stop stop-color="#88b4bd"/><stop offset=".5" stop-color="#4c6688"/><stop offset="1" stop-color="#24283c"/></radialGradient>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fffcfc"/></pattern>
+ </defs><path d="M81 4Q20 18 46 72" fill="none" stroke="#ffffff" stroke-width="9"/><path d="M81 4Q20 18 46 72" fill="none" stroke="#4e536b" stroke-width="7" stroke-linecap="round" stroke-dasharray=".1 9"/>
+<g transform="rotate(15 54 92)" stroke-linejoin="round"><path id="heart" d="M54 132L11 90Q-6 56 31 55Q46 54 54 68Q71 44 94 63Q119 86 54 132Z" fill="url(#metal)" stroke="#46475d" stroke-width="3"/>
+<path d="M54 119L21 86Q9 64 33 64Q44 65 54 80Q69 56 88 72Q101 85 54 119Z" fill="url(#h)" stroke="#846486" stroke-width="2"/>
+<path d="M25 79Q28 69 36 72" stroke="white" fill="none" stroke-width="5" stroke-linecap="round"/></g><path d="M83 38Q85 62 102 64Q85 66 83 87Q81 66 65 64Q81 62 83 38" fill="white" stroke="#846486"/></svg>

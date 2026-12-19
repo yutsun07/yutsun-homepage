@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410">
+ <defs>
+ <linearGradient id="h" x2=".25" y2="1"><stop stop-color="#fffaf9"/><stop offset=".28" stop-color="#ffabd3"/><stop offset=".56" stop-color="#e489ac"/><stop offset=".85" stop-color="#ffd5ed"/><stop offset="1" stop-color="#f28ab0"/></linearGradient>
+ <linearGradient id="metal" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".22" stop-color="#9bc7ea"/><stop offset=".38" stop-color="#fdfaff"/><stop offset=".49" stop-color="#6b7995"/><stop offset=".53" stop-color="#a3ece6"/><stop offset=".8" stop-color="#ffe4fb"/><stop offset="1" stop-color="#8598c3"/></linearGradient>
+ <radialGradient id="lens"><stop stop-color="#88b4bd"/><stop offset=".5" stop-color="#4c6688"/><stop offset="1" stop-color="#24283c"/></radialGradient>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fffcfc"/></pattern>
+ </defs><g stroke="#819fa1" stroke-width="1.3" fill="white" opacity=".66"><path d="M43 26L48 43L66 46L51 56L52 74L39 63L21 69L28 53L17 37L36 42Z"/><path d="M292 217l5 13 13 6-13 3-8 14-3-13-13-8 13-2Z" fill="#ffdfeb"/><circle cx="221" cy="101" r="10"/><path d="M219 101q6 5 7-2q-3-8-10-2q-8 10 7 14M121 307v44M99 328h44M106 314l30 29M106 343l30-29" fill="none"/><path d="M204 344q-16-18 0-17q14-15 13 4q13 14-4 12q-10 13-9 1Z"/></g></svg>

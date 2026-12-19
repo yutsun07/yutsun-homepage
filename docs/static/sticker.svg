@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 240">
+<defs>
+<linearGradient id="sky" x2=".22" y2="1"><stop stop-color="#566cce"/><stop offset=".42" stop-color="#84baff"/><stop offset=".76" stop-color="#99e4ed"/><stop offset="1" stop-color="#fff3d6"/></linearGradient>
+<linearGradient id="metal" x2=".28" y2="1"><stop stop-color="#fff"/><stop offset=".2" stop-color="#fff2fa"/><stop offset=".36" stop-color="#f6aadb"/><stop offset=".47" stop-color="#a263be"/><stop offset=".51" stop-color="#ffc6e1"/><stop offset=".8" stop-color="#ffe8f9"/><stop offset="1" stop-color="#e994ce"/></linearGradient>
+<linearGradient id="grass" x2="0" y2="1"><stop stop-color="#dbfa96"/><stop offset="1" stop-color="#43bd9d"/></linearGradient>
+<radialGradient id="planet" cx=".34" cy=".2" r=".85"><stop stop-color="#fffffa"/><stop offset=".22" stop-color="#ffdaee"/><stop offset=".48" stop-color="#e59bda"/><stop offset=".72" stop-color="#ad8aec"/><stop offset=".89" stop-color="#7e80e1"/><stop offset="1" stop-color="#a3fff6"/></radialGradient>
+<radialGradient id="glass" cx=".35" cy=".3" r=".75"><stop stop-color="#fff" stop-opacity=".4"/><stop offset=".62" stop-color="#ffc1fd" stop-opacity=".12"/><stop offset=".86" stop-color="#89ddff" stop-opacity=".4"/><stop offset="1" stop-color="#fff"/></radialGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="spark" d="M0 -29Q2 -2 21 0Q2 2 0 29Q-2 2 -21 0Q-2 -2 0 -29"/>
+<path id="star" d="M0 -55 Q5 -57 17 -21 Q20 -17 52 -16 Q58 -13 29 10 Q25 12 34 45 Q34 51 1 31 Q-2 29 -31 46 Q-38 49 -28 11 Q-27 9 -54 -12 Q-59 -19 -18 -19 Q-14 -19 -4 -52Z"/>
+</defs><g stroke="#7c70b4" fill="#fffafa" stroke-width="3"><path transform="translate(125 120) scale(1 1)" d="M0 0Q60 -14 110 -89 Q126 -48 79 -12 Q104 -20 105 -32 Q112 1 72 19 Q90 16 97 9 Q95 48 27 45Z"/><path transform="translate(125 120) scale(-1 1)" d="M0 0Q60 -14 110 -89 Q126 -48 79 -12 Q104 -20 105 -32 Q112 1 72 19 Q90 16 97 9 Q95 48 27 45Z"/></g><use href="#star" transform="translate(125 129) rotate(-8) scale(1.12)" fill="url(#metal)" stroke="#fff9fa" stroke-width="3"/><use href="#spark" transform="translate(92 50) scale(0.68)" fill="#ffacd4"/><use href="#spark" transform="translate(183 185) scale(0.9)" fill="#78b5ee"/><rect width="100%" height="100%" filter="url(#noise)" opacity=".105" style="mix-blend-mode:multiply"/></svg>

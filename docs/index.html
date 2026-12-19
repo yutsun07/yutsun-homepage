@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>魚之樂</title><link rel="stylesheet" href="./static/site.css">
+<link rel="stylesheet" href="./static/motion.css">
+<link rel="stylesheet" href="./static/collage.css">
+<link rel="stylesheet" href="./static/yutsun.css"><link rel="stylesheet" href="./static/folder.css"><link rel="stylesheet" href="./static/paper.css"><link rel="stylesheet" href="./static/lake.css"><link rel="stylesheet" href="./static/press.css"><div id="progress" aria-hidden="true"></div>
+<div class="shell">
+<header><b>✿　魚之樂　 /　YU ZHI LE.EXE</b><span aria-hidden="true">─　□　×</span></header>
+<div class="address"><a href="#" aria-label="主页">◀</a><span id="path"><span></span></span><button id="copyLink" title="复制本页链接" aria-label="复制本页链接">⧉</button><button id="findBtn" title="全站搜索（/）" aria-label="全站搜索"><svg width="15" height="15" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="5"/><path d="m11 11 6 6"/></svg></button><time></time><button id="motion" aria-pressed="true">动效 开</button></div>
+<div class="layout"><aside><div class="holder"><div class="profile" data-move="avatar"></div><a id="heart" href="#管理" aria-label="登录或打开后台" title="登录或打开后台" data-move="lock"></a></div><div class="directory" id="menuWin"><div class="winbar"><b>✧ MENU</b><button type="button" class="min" aria-expanded="true" aria-label="收起 MENU">−</button><button type="button" class="hidewin" aria-label="关闭 MENU">×</button></div><nav></nav></div>
+<div class="side" id="soundWin"><div class="winbar"><b>♫ SOUND</b><button type="button" class="min" aria-expanded="true" aria-label="收起 SOUND">−</button><button type="button" class="hidewin" aria-label="关闭 SOUND">×</button></div>
+<audio id="music" preload="none" loop src="./static/afterglow.wav"></audio>
+<button class="player" type="button" aria-label="播放音乐" aria-pressed="false"><span class="disc"></span><span id="status">▶ 播放</span></button>
+<button id="track" aria-expanded="false" aria-controls="mixer" title="展开播放器"><span>余晖</span> ♫ <i>▾</i></button>
+<canvas width="95" height="23" id="bars" aria-hidden="true"></canvas>
+<div id="mixer" hidden><label id="elapsed" for="seek">0:00 / 0:48</label><input id="seek" aria-label="播放进度" type="range" min="0" max="48" step=".1" value="0"><label for="vol">音量</label><input id="vol" type="range" value="40" aria-label="音量"></div>
+<button id="random">⚄　随机翻一页</button></div></aside>
+<div class="content"><main></main>
+<div class="tail" aria-hidden="true"><span class="stamp">YuTsun</span><span class="lace"></span><pre> /)/)
+( . .)
+( づ♡</pre><span class="lace"></span><span class="barcode"></span></div></div></div>
+<div id="dock" hidden><button hidden data-restore="menuWin" aria-label="恢复 MENU">▤ MENU</button><button hidden data-restore="soundWin" aria-label="恢复 SOUND">♫ SOUND</button></div><footer>✦　魚之樂　/　个人主页 <a href="#">回到首页 ↑</a></footer></div>
+<dialog id="hello"><div class="bar">♡　MESSAGE.EXE<button data-close aria-label="关闭">×</button></div><pre> /)/)
+( . .)
+( づ♡</pre><p></p><button data-close>收到 ♡</button></dialog>
+<dialog id="window16"></dialog><dialog id="lightbox"><button aria-label="关闭">×</button><img alt="大图"><div><button data-step="-1">←</button><p></p><button data-step="1">→</button></div></dialog><div role="status" hidden id="toast"></div>
+<script src="./static/pages-mode.js"></script><script src="./static/site.js"></script><script src="./static/library.js"></script><script src="./static/motion.js"></script><script src="./static/folder.js"></script><script src="./static/paper.js"></script><script src="./static/lake.js"></script><script src="./static/desktop.js"></script><script src="./static/reading.js"></script><script src="./static/writing.js"></script></html>
+

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100">
+<defs><pattern id="dp" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.6" fill="#b59ab4"/></pattern></defs>
+<path d="m39 50 49-11-22-20 48 9-2-23 30 16 31-20 4 21 66-17-34 27 62 3-45 21 30 14-67-2 15 30-49-19-52 18 11-22-64 11 38-26Z" fill="url(#dp)"/>
+<g transform="rotate(-10 149 47)" stroke="#505c76" stroke-width="1.6" stroke-linejoin="round">
+<path d="m150 5 40 23v42l-40 23-40-23V28Z" fill="#b9daee" stroke="#fff" stroke-width="7"/>
+<path d="m150 5 40 23v42l-40 23-40-23V28Z" fill="#b9daee"/>
+<path d="M150 5v16l40 7-15 38 15 4m-40 23 25-27h-50l25 27m-40-23 15-4-15-38 40-7" fill="#e5f5f1"/>
+<path d="M150 21l-25 45h50Z" fill="#f8f4cc"/>
+<text x="137" y="58" stroke="none" font-family="monospace" font-weight="bold" font-size="21" fill="#526283">20</text>
+</g>
+<path d="M60 30v33M43 46h34M48 34l24 24m-24 0 24-24" stroke="#6f9a9e" stroke-width="3"/>
+<text x="8" y="80" font-family="monospace" font-size="14" fill="#637f89">/roll</text><text x="211" y="87" font-family="monospace" font-size="14" fill="#756180">+ 1D6</text></svg>
