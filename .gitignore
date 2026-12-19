@@ -1,0 +1,11 @@
+private/
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+.env*
+.venv/
+backups/
+secret
+setup.txt
+*.zip
