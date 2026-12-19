@@ -62,7 +62,7 @@ async function send(path,j){
 }
 function profileEditor(){
  main.innerHTML=title('修改头像和 ID','MY PROFILE')+`<form class="settings">
- <img class="preview" src="${profile.custom?'/avatar':'./static/portrait-print.jpg'}" alt="头像预览">
+ <img class="preview" src="${profile.avatarUrl||'./static/portrait-print.jpg'}" alt="头像预览">
  <label>公开显示的 ID<input required name="nickname" maxlength="32" value="${esc(profile.nickname)}"></label>
  <label>更换头像（可选）<input type="file" accept="image/jpeg,image/png,image/webp"></label>
  <div class="actions"><button type="button" id="reset">恢复默认头像</button><button>保存资料</button>${link('管理','取消')}</div><output></output></form>`
@@ -105,7 +105,7 @@ async function render(event){
  const x=rows.find(y=>y.id==page),section=x?(x.kind=='随笔'?'随笔':x.kind=='日历'?'日历':'仓库'):['编辑','资料','个人空间','留言管理','设置'].includes(page)?'管理':page=='书架'?'仓库':page
  const ghost=capturePage(section)
  crumbs(page,id,x,section)
- $('.profile').innerHTML=`<img src="${profile.custom?'/avatar':'./static/portrait-print.jpg'}" alt="头像"><b>${esc(profile.nickname)}</b><small>●　ONLINE</small>`
+ $('.profile').innerHTML=`<img src="${profile.avatarUrl||'./static/portrait-print.jpg'}" alt="头像"><b>${esc(profile.nickname)}</b><small>●　ONLINE</small>`
  drawNav(section)
  $('#random').onclick=()=>{let pool=all.filter(y=>y.id!=page&&articles(y));if(pool.length)location.hash=pool[Math.floor(Math.random()*pool.length)].id;else location.hash='书架'}
  const selectingDay=page==='日历'&&!!id&&Array.from(main.querySelectorAll('.days a')).some(a=>a.ariaLabel===id)
